@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockchain | Web3</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.0/ScrollTrigger.min.js"></script>
+    <style>
+        /* Mobile-first styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .glow-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, #0a0a0a, #000);
+            z-index: -1;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            background: rgba(0, 0, 0, 0.8);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .navbar ul {
+            display: none; /* hide menu on mobile by default */
+            flex-direction: column;
+            gap: 15px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            background: rgba(0, 0, 0, 0.9);
+            position: absolute;
+            top: 60px;
+            right: 20px;
+            border-radius: 8px;
+        }
+
+        .navbar ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 1rem;
+        }
+
+        .navbar ul.show {
+            display: flex;
+        }
+
+        .toggle {
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+
+        header.hero {
+            text-align: center;
+            padding: 80px 20px 40px;
+        }
+
+        header.hero h1 {
+            font-size: 2rem;
+        }
+
+        header.hero p {
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .content h2 {
+            font-size: 1.3rem;
+            margin-top: 20px;
+        }
+
+        .content ul {
+            padding-left: 20px;
+        }
+
+        footer.footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        /* Media queries for larger screens */
+        @media (min-width: 768px) {
+            .navbar ul {
+                display: flex;
+                flex-direction: row;
+                position: static;
+                background: none;
+                gap: 20px;
+            }
+            .toggle {
+                display: none;
+            }
+
+            header.hero h1 {
+                font-size: 3rem;
+            }
+
+            header.hero p {
+                font-size: 1.2rem;
+            }
+
+            .content h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="glow-bg"></div>
+
+<nav class="navbar">
+    <div class="logo">WEB3</div>
+    <ul id="navMenu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="use-cases.html">Use Cases</a></li>
+    </ul>
+    <div class="toggle" id="menuToggle">☰</div>
+    <div class="toggle" id="themeToggle">🌙</div>
+</nav>
+
+<header class="hero reveal">
+    <h1>Understanding Blockchain</h1>
+    <p>A simple guide to how decentralization shapes the future.</p>
+</header>
+
+<section class="content reveal">
+    <h2>What is Blockchain?</h2>
+    <p>Blockchain is a decentralized digital ledger that stores information across thousands of computers.</p>
+
+    <h2>Why It Matters</h2>
+    <ul>
+        <li>Security through cryptography</li>
+        <li>Decentralized network</li>
+        <li>Transparent and tamper-proof</li>
+        <li>Foundation of Web3 technology</li>
+    </ul>
+</section>
+
+<footer class="footer">
+    <p>© 2025 Web3 Blockchain | Built by Elijah</p>
+</footer>
+
+<script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('show');
+    });
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
